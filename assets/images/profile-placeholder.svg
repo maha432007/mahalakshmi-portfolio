@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-labelledby="title desc">
+  <title id="title">Profile photo placeholder for Mahalakshmi G</title>
+  <desc id="desc">Stylized monogram placeholder with initials MG on a midnight navy and teal backdrop</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172A40" />
+      <stop offset="100%" stop-color="#101B2D" />
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14B8A6" />
+      <stop offset="65%" stop-color="#0D9488" />
+      <stop offset="100%" stop-color="#F4B860" stop-opacity="0.7" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#bg)" />
+  <g opacity="0.14" stroke="#14B8A6" stroke-width="1">
+    <path d="M0 80 H400 M0 160 H400 M0 240 H400 M0 320 H400" />
+    <path d="M80 0 V400 M160 0 V400 M240 0 V400 M320 0 V400" />
+  </g>
+  <circle cx="200" cy="188" r="108" fill="none" stroke="url(#ring)" stroke-width="2.5" stroke-dasharray="10 8" opacity="0.75" />
+  <circle cx="200" cy="188" r="90" fill="#101B2D" stroke="#223A54" stroke-width="2" />
+  <text x="200" y="208" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="72" font-weight="700" letter-spacing="4" fill="#F5F7FA">MG</text>
+  <rect x="92" y="316" width="216" height="36" rx="18" fill="#172A40" stroke="#223A54" stroke-width="1.5" />
+  <text x="200" y="339" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2" fill="#AAB7C4">PORTRAIT PLACEHOLDER</text>
+</svg>

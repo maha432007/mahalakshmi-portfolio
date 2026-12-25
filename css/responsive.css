@@ -1,0 +1,143 @@
+/* ==========================================================================
+   Responsive Breakpoints (Mobile-first progressive enhancement)
+   ========================================================================== */
+
+/* Small tablets and large phones (>= 600px) */
+@media (min-width: 600px) {
+  .container {
+    padding-inline: 28px;
+  }
+
+  .attributes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .highlights-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .certs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .interests-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+/* Tablets (>= 768px) */
+@media (min-width: 768px) {
+  .section {
+    padding-block: 92px;
+  }
+
+  .section-header {
+    margin-bottom: 48px;
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr 1.15fr;
+    gap: 28px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.2fr 1.6fr auto;
+    align-items: center;
+  }
+
+  .footer-links {
+    justify-content: center;
+  }
+}
+
+/* Desktop & Laptop (>= 1024px) */
+@media (min-width: 1024px) {
+  .container {
+    padding-inline: 32px;
+  }
+
+  /* Inline Desktop Navigation */
+  .nav-toggle {
+    display: none;
+  }
+
+  .nav-menu {
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    gap: 4px;
+    padding: 0;
+    background-color: transparent;
+    border-bottom: none;
+    box-shadow: none;
+    transform: none;
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav-link {
+    padding: 8px 11px;
+    font-size: 0.9rem;
+  }
+
+  .nav-link-cta {
+    margin-top: 0;
+    margin-left: 6px;
+    padding: 8px 16px;
+  }
+
+  /* Hero Two-Column Layout */
+  .hero-grid {
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: 56px;
+  }
+
+  .about-layout {
+    grid-template-columns: 1fr 1.15fr;
+    gap: 48px;
+  }
+
+  .highlights-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .certs-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .interests-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Large Screens (>= 1200px) */
+@media (min-width: 1200px) {
+  .nav-link {
+    padding: 8px 13px;
+    font-size: 0.92rem;
+  }
+
+  .section {
+    padding-block: 104px;
+  }
+}
