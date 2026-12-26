@@ -1,3 +1,4 @@
+
 # Mahalakshmi G – Personal Portfolio Website
 
 A responsive, accessible personal portfolio built with **HTML5, CSS3, and vanilla JavaScript** (no frameworks). Designed with a high-contrast Midnight Navy (`#101B2D`) and Teal (`#14B8A6`) palette meeting WCAG AA contrast standards.
@@ -58,3 +59,6 @@ git add .
 git commit -m "Update portfolio content"
 git push
 ```
+
+# mahalakshmi-portfolio
+
